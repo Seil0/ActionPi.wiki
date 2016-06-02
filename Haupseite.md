@@ -1,3 +1,3 @@
-# Wilkommen im ActionPi Wiki!
+# Wilkommen im ActionPi wiki!
 
 Wiki und Dokumentation folgen bald!
