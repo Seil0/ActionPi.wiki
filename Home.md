@@ -7,6 +7,7 @@ Wiki and documentation will bee done soon!
 2. download the folowing programms
 
 3. Now download the ActionPi Software and unzip it    
+`cd /home/pi/Downloads/`      
 `wget -O ActionPi-master.zip https://github.com/Seil0/ActionPi/archive/master.zip`     
 `unzip ActionPi-master.zip`
 
