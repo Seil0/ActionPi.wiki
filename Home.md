@@ -22,7 +22,8 @@ Wiki and documentation will bee done soon!
 `sudo apt-get install usbmount geany cmake imagemagick fbi i2c-tools gpac`     
 3. now download or copy the ActionPi Software and unzip it    
 `cd /home/pi/Downloads/`      
-`wget -O ActionPi_install_offline.zip https://github.com/Seil0/ActionPi/releases/download/1.02/ActionPi_install_offline.zip` or copy the file in your downloads directory     
+`wget -O ActionPi_install_offline.zip https://github.com/Seil0/ActionPi/releases/download/1.02/ActionPi_install_offline.zip`     
+**or** copy the file in your downloads directory     
 `unzip ActionPi_install_offline.zip`
 
 4. execute the build script and the ActionPi and all needed libraries software will be installed   
