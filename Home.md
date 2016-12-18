@@ -3,6 +3,8 @@
 Wiki and documentation will bee done soon!
 
 ## Installation   
+This are the instructions to install all needed programs on raspbian and a ready for use ActionPi software.       
+There are several additional hardware parts needed, make sure you haven't forgot anything.     
 ### with the build script and an internet connection    
 1. set up a new raspbian lite image
 2. install the following programs     
@@ -32,3 +34,7 @@ Wiki and documentation will bee done soon!
 
 
 ### manual installation
+will be done soon      
+
+## hardware installation   
+will be done soon    
