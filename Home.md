@@ -36,4 +36,7 @@ This are the instructions to install all needed programs on raspbian and a ready
 will be done soon      
 
 ## hardware installation   
-will be done soon    
+As base for the ActionPi a Raspberry Pi model A is used and a picamera v1 as camera modul.
+Maybe in the future there will be also a ActionPi based on the pi zero and the picamera v2.
+We also used a real Time clock for the exact time and date, a usb stick as storage for photos and videos and a few buttons to controll the software.     
+####Exact build up will be done soon.
