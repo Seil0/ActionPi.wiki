@@ -1,3 +1,3 @@
-[Main Page](https://github.com/Seil0/ActionPi/wiki)
+[Main Page(en)](https://github.com/Seil0/ActionPi/wiki)
 
-[Haupseite](https://github.com/Seil0/ActionPi/wiki/Haupseite)
+[Haupseite(de)](https://github.com/Seil0/ActionPi/wiki/Haupseite)
