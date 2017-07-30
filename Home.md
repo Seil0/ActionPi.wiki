@@ -1,7 +1,7 @@
 # Welcome to the ActionPi wiki!
 Here you can find the documentation for the ActionPi hardware and software.
 
-##ActionPi
+## ActionPi
 ... that stands for infinite possibilities. Full camera control, RAW video and photo, direct upload on the Internet, face detection and many more features.
 
 Build a camera for yourself? Does not work? - works perfectly! The ActionPi is a self-built camera based on a Raspberry Pi model A + and a 5 MPixel [picamera] (https://www.raspberrypi.org/learning/getting-started-with-picamera/). It's controlled by a program written in C ++, which provides all functions such as the setting menu, the image viewer and the recording function.
