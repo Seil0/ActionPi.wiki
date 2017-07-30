@@ -4,20 +4,19 @@ Die empfohlene Methode hierfür ist die Installation via Bild-Script. Es besteht
 Das Script lädt alle benötigten Programme und Bibliotheken herunter und installiert diese. Des weiter richtet es auf Wunsch die Echtzeituhr sowie den Autostart der Software ein.
    
 ## online Build-Script   
-1. Setze ein neues Raspian Image auf.
+1. Setze ein neues Raspian Lite Image auf.
 2. Installiere die folgenden Programme:    
 `sudo apt-get install usbmount cmake imagemagick fbi i2c-tools gpac`     
 3. Lade die ActionPi Software herunter und entpcke sie.    
 `cd ~/Downloads/`      
-`wget -O ActionPi-master.zip https://github.com/Seil0/ActionPi/archive/master.zip`     
-`unzip ActionPi-master.zip`
+`git clone https://github.com/Seil0/ActionPi.git`     
 
 4. Mach das Build-Script ausführbar und führe es aus, die ActionPi Software und alle benötigten Bibliotheken werden nun installiert.   
-`cd ActionPi-master/`    
+`cd ActionPi/`    
 `./build.sh`  
 
 ## offline Build-Script
-1. Setze ein neues Raspian Image auf.
+1. Setze ein neues Raspian Lite Image auf.
 2. Installiere die folgenden Programme, entweder mit wie oben beschrieben mit Internetverbindung oder über die entsprechenden Pakete:
 * usbmount
 * cmake
@@ -36,7 +35,7 @@ Das Script lädt alle benötigten Programme und Bibliotheken herunter und instal
 ## manuale Installation
 Die manuelle installation wird nur für fortgeschrittene Benutzer empfohlen!
 
-1. Setze ein neues Raspian Image auf.
+1. Setze ein neues Raspian Lite Image auf.
 2. Installiere die folgenden Programme:    
 `sudo apt-get install usbmount cmake imagemagick fbi i2c-tools gpac`    
 3. Installiere die raspicam c++ Bibliothek.
@@ -67,7 +66,7 @@ sudo make install
 ```
 cd ~/Downloads/
 git clone https://github.com/Seil0/ActionPi.git
-cd ActionPi
+cd ActionPi/
 g++ -Wall ActionPi.cpp -oActionPi -l raspicam -l bcm2835 -std=c++0x
 mkdir ~/ActionPi
 mv -i ActionPi ~/ActionPi/ActionPi
