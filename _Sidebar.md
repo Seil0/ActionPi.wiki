@@ -7,3 +7,4 @@
 * [Haupseite](https://github.com/Seil0/ActionPi/wiki/Haupseite)
 * [Hardware](https://github.com/Seil0/ActionPi/wiki/Hardware-(de))
 * [Software](https://github.com/Seil0/ActionPi/wiki/Software-(de))
+* [Bedienungsanleitung](https://github.com/Seil0/ActionPi/wiki/Bedienungsanleitung-(de))
