@@ -63,7 +63,7 @@ make
 sudo make check
 sudo make install
 ```
-5. Installiere die ActionPi Software
+5. Installiere die ActionPi Software.
 ```
 cd ~/Downloads/
 git clone https://github.com/Seil0/ActionPi.git
@@ -83,5 +83,5 @@ chmod +x ActionPi
 sudo service dhcpcd stop
 sudo systemctl disable dhcpcd
 ```
-9. Starte das System neu (empfohlen)    
+9. Starte das System neu (empfohlen).    
 `sudo reboot`
