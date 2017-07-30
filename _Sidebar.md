@@ -1,6 +1,7 @@
 ## english
 * [Home](https://github.com/Seil0/ActionPi/wiki)
 * [Hardware](https://github.com/Seil0/ActionPi/wiki/Hardware-(en))
+* [Software](https://github.com/Seil0/ActionPi/wiki/Software-(en))
 
 ## deutsch
 * [Haupseite](https://github.com/Seil0/ActionPi/wiki/Haupseite)
