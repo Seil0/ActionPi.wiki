@@ -83,5 +83,5 @@ chmod +x ActionPi
 sudo service dhcpcd stop
 sudo systemctl disable dhcpcd
 ```
-9. Das System Neustarten (empfohlen)
+9. Das System Neustarten (empfohlen)    
 `sudo reboot`
