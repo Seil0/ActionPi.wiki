@@ -1,4 +1,19 @@
-will be done soon
+# Overview
+The ActionPi is made of several hardware components:
+* Raspberry PI Model A +
+* Micro SD card (at least 4 GB)
+* Camera module Raspberry Pi Camera
+* Real-time clock DS1307-RTC
+* USB stick
+* Display
+* Button and switches
+* Load control
+* Batteries
+* Case
+
+# Construction
+
+will be done soon!
 
 # Case
 
