@@ -13,7 +13,11 @@ The ActionPi is made of several hardware components:
 
 # Construction
 
-will be done soon!
+### Circuit-diagram
+![Circuit-diagram](https://github.com/Seil0/ActionPi/blob/master/wiki/ActionPi_Schaltplan.jpg)
+
+### Power-supply
+![Power-supply](https://github.com/Seil0/ActionPi/blob/master/wiki/Stromversorgung_Schaltplan.png)
 
 # Case
 
