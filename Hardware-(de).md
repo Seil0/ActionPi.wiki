@@ -21,3 +21,8 @@ Die ActionPi besteht aus mehreren Hardware-Komponenten:
 
 # Gehäuse
 Das Gehäuse der ActionPi besteht ist 3d gedruckt, das fertige Modell als Cinema4d Datei findest du [hier](https://github.com/Seil0/ActionPi/blob/master/wiki/Actioncam_1_3.c4d).
+
+Du kannst alle Teile als stl Datei hier finden:
+* [Vorderseite](https://github.com/Seil0/ActionPi/blob/master/wiki/Vorderseite.stl)
+* [Rahmen](https://github.com/Seil0/ActionPi/blob/master/wiki/Rahmen.stl)
+* [Rückseite](https://github.com/Seil0/ActionPi/blob/master/wiki/R%C3%BCckseite.stl)
