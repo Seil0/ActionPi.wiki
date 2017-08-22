@@ -21,4 +21,7 @@ The ActionPi is made of several hardware components:
 
 # Case
 
-The case of the ActionPi is 3d printed, the finished model as Cinema4d file can be found [here](https://github.com/Seil0/ActionPi/blob/master/wiki/Actioncam_1_3.c4d).
+The case of the ActionPi is 3d printed, the finished model as Cinema4d file can be found [here](https://github.com/Seil0/ActionPi/blob/master/wiki/Actioncam_1_3.c4d). You can find all parts as stl file here:
+* [front](https://github.com/Seil0/ActionPi/blob/master/wiki/Vorderseite.stl)
+* [frame](https://github.com/Seil0/ActionPi/blob/master/wiki/Rahmen.stl)
+* [back](https://github.com/Seil0/ActionPi/blob/master/wiki/R%C3%BCckseite.stl)
