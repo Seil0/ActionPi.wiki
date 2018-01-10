@@ -18,5 +18,3 @@ Technische Daten:
 * USB Host für Foto und Video abspeichern bis zu 4TB
 * Unterstützt die "Design rule for Camera File system"
 * Wahlweise mit GUI oder ohne GUI
-
-![osi-certified-120x100](http://www.samurajdata.se/opensource/mirror/trademarks/osi-certified/web/osi-certified-120x100.png)
