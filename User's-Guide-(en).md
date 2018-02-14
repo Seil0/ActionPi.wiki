@@ -1,1 +1,6 @@
-soon
+## First use of the camera
+Before you can start using the camera, you have to prepare the USB-Stick. The camera supports all USB 2.0- and 3.0-Sticks, as well as USB hard drives up to 4TB. The integrated USB port delivers a maximum current of 300 mAh. When you use an external hard drive, therefore, an additional power supply must be used. The USB storage device must not have more than one partition and must be formatted in the FAT32 file system. We recommend, for saving videos and taking multiple photos in a short period of time to use fast USB-Stick. Write rates over 10 MB/s are beneficial. The USB-Stick can then be plugged into the switched-off camera.
+
+## Turn on the camera
+To turn on the camera, the built-in batteries need to have enough power, otherwise they may result in loss of recorded pictures and videos.To switch on the camera, the main switch on the front is moved from "OFF" to "ON". After that, the camera should start to glow and the image on the built-in display should be recognizable. If this is not the case, check that the video output selection switch is set to "INT.". The display shows the text-based boot process of the Linux kernel. After about 20 seconds, the camera image appears on the display. Below the display you can see if the folder for the photos and videos has just been created or already existed.
+
