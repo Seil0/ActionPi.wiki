@@ -7,7 +7,7 @@ Das Script lädt alle benötigten Programme und Bibliotheken herunter und instal
 1. Setze ein neues Raspian Lite Image auf.
 2. Installiere die folgenden Programme:    
 `sudo apt-get install usbmount cmake imagemagick fbi i2c-tools gpac`     
-3. Lade die ActionPi Software herunter und entpcke sie.    
+3. Lade die ActionPi Software herunter und entpacke sie.    
 `cd ~/Downloads/`      
 `git clone https://github.com/Seil0/ActionPi.git`     
 
